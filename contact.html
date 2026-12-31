@@ -12,7 +12,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="stylesheet" href="brand.css">
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -30,13 +30,13 @@
   </header>
   <main id="main">
     <section class="wrap page-head">
-      <h1>Talk to us.</h1>
-      <div class="direct"><a href="tel:+12182326595">218-232-6595</a><p>Sunday Properties<br>Florida real estate license CQ1074054</p><p>Call or send the form. Tell us which one you are and we will know where to start.</p></div>
+      <h1>Get in touch</h1>
+      <div class="direct"><a href="tel:+12182326595">218-232-6595</a><p>Koons Real Estate Inc<br>Florida real estate license CQ1074054</p><p>Call us, or fill this out and we'll get back to you.</p></div>
     </section>
     <section class="wrap block block--first">
-      <form id="contactForm" novalidate>
+      <form id="contactForm" class="js-form" novalidate>
         <fieldset>
-          <legend>Which one are you?</legend>
+          <legend>I'm contacting you because</legend>
           <label><input type="radio" name="role" value="owner" checked> I own a rental</label>
           <label><input type="radio" name="role" value="tenant"> I'm a tenant</label>
           <label><input type="radio" name="role" value="renter"> I need a place</label>
@@ -47,8 +47,8 @@
         <p class="field" data-role="owner"><label for="property">Property address and number of units</label><input id="property" name="property"></p>
         <p class="field" data-role="tenant" hidden><label for="home">Your address and unit</label><input id="home" name="home"></p>
         <p class="field" data-role="renter" hidden><label for="move">When do you want to move?</label><input id="move" name="move_date" type="date"></p>
-        <p class="field field--wide"><label for="message">How can we help?</label><textarea id="message" name="message" rows="5" required></textarea></p>
-        <div class="send"><button class="button" type="submit">Send</button><p id="formStatus" role="status"></p></div>
+        <p class="field field--wide"><label for="message">What's going on?</label><textarea id="message" name="message" rows="5" required></textarea></p>
+        <div class="send"><button class="button" type="submit">Send</button><p class="js-status" role="status"></p></div>
       </form>
     </section>
   </main>
@@ -65,10 +65,10 @@
       </div>
       <div class="site-footer__contact">
         <a href="tel:+12182326595">218-232-6595</a>
-        <p>Sunday Properties<br>Florida real estate license CQ1074054</p>
+        <p>Koons Real Estate Inc<br>Florida real estate license CQ1074054</p>
       </div>
     </div>
   </footer>
-  <script src="main.js"></script>
+  <script src="main.js?v=4"></script>
 </body>
 </html>

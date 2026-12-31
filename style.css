@@ -59,6 +59,13 @@ button { cursor: pointer; }
 .proof .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 24px 40px; align-items: center; padding-block: 56px; }
 .proof__number { font-size: clamp(140px, 24vw, 300px); font-weight: 500; line-height: 0.8; letter-spacing: -0.07em; }
 .proof h2 + p { max-width: 44ch; margin: 14px 0 24px; }
+.estimate__text { margin: 14px 0 28px; }
+#estimate .split { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); }
+#estimate .field input { background: var(--warm-white); }
+.paths { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.paths a { padding: 24px 0; border-top: 1px solid var(--charcoal); text-decoration: none; }
+.paths a:hover h3 { text-decoration: underline; text-underline-offset: 6px; }
+.paths h3 { margin-bottom: 8px; }
 .block__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; margin-bottom: 28px; }
 .listings { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 32px 24px; margin: 0; padding: 0; list-style: none; }
 .photo { display: grid; place-items: center; aspect-ratio: 5 / 3; margin-bottom: 12px; background: var(--sand); }
@@ -89,6 +96,12 @@ summary { font-weight: 600; cursor: pointer; }
 .after-list { margin-top: 32px; }
 .tasks .tasks__urgent { background: var(--charcoal); color: var(--warm-white); }
 
+/* Rent estimate offer */
+.offer { position: fixed; right: 24px; bottom: 24px; z-index: 4; width: min(360px, calc(100% - 32px)); padding: 26px; border: 1px solid var(--charcoal); background: var(--warm-white); }
+.offer h2 { padding-right: 32px; font-size: 24px; line-height: 1.15; }
+.offer p { margin: 10px 0 18px; }
+.offer__close { position: absolute; top: 8px; right: 8px; width: 44px; height: 44px; border: 0; background: none; font-size: 26px; line-height: 1; }
+
 /* Contact */
 form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 24px; max-width: 860px; }
 fieldset, .field--wide, .send { grid-column: 1 / -1; }
@@ -103,12 +116,15 @@ fieldset input { accent-color: var(--coral); }
 .send { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
 
 @media (max-width: 860px) {
-  .split, .services, .tasks, .proof .wrap { grid-template-columns: minmax(0, 1fr); }
+  .split, #estimate .split, .services, .paths, .tasks, .proof .wrap { grid-template-columns: minmax(0, 1fr); }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .block { padding-block: 56px; }
   .block--first { padding-top: 0; }
 }
 @media (max-width: 560px) {
+  .offer { right: 16px; bottom: 16px; padding: 18px; }
+  .offer h2 { font-size: 20px; }
+  .offer p { margin: 6px 0 14px; font-size: 16px; }
   .site-header nav { gap: 20px; }
   .hero h1, .page-head h1 { flex-basis: 100%; }
   .houses { width: 170%; max-width: none; margin-left: -58%; }

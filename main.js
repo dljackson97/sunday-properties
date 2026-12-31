@@ -26,19 +26,47 @@ if (week) {
   select(tabs[tabs.length - 1]);
 }
 
-// Contact form. Preview only: nothing is sent until a form key is added.
-const form = document.getElementById('contactForm');
-if (form) {
+// Contact form: show the question that fits the person.
+const contact = document.getElementById('contactForm');
+if (contact) {
   const showRole = () => {
-    form.querySelectorAll('[data-role]').forEach((field) => {
-      field.hidden = field.dataset.role !== form.elements.role.value;
+    contact.querySelectorAll('[data-role]').forEach((field) => {
+      field.hidden = field.dataset.role !== contact.elements.role.value;
       field.querySelector('input').disabled = field.hidden;
     });
   };
-  form.addEventListener('change', (e) => { if (e.target.name === 'role') showRole(); });
+  contact.addEventListener('change', (e) => { if (e.target.name === 'role') showRole(); });
+  showRole();
+}
+
+// Preview only: nothing is sent until a form key is added.
+document.querySelectorAll('.js-form').forEach((form) => {
   form.addEventListener('submit', (e) => {
     e.preventDefault();
-    if (form.reportValidity()) document.getElementById('formStatus').textContent = 'This is a preview, so nothing was sent.';
+    if (form.reportValidity()) form.querySelector('.js-status').textContent = 'This is a preview, so nothing was sent.';
   });
-  showRole();
+});
+
+// Rent estimate offer: appears after a few seconds, stays closed for the visit once dismissed,
+// and stays out of the way of the estimate form and, on phones, of the main button.
+const offer = document.getElementById('offer');
+if (offer) {
+  const store = { get: () => { try { return sessionStorage.getItem('offerClosed'); } catch { return null; } },
+    set: () => { try { sessionStorage.setItem('offerClosed', '1'); } catch { /* storage is blocked */ } } };
+  let ready = false;
+  let closed = Boolean(store.get());
+  const estimate = document.getElementById('estimate');
+  const mainButton = document.querySelector('main .actions');
+  const phone = window.matchMedia('(max-width: 560px)');
+  const onScreen = (el) => { const box = el.getBoundingClientRect(); return box.top < window.innerHeight && box.bottom > 0; };
+  const update = () => {
+    offer.hidden = !ready || closed || Boolean(estimate && onScreen(estimate)) || (phone.matches && onScreen(mainButton));
+  };
+  const close = () => { closed = true; store.set(); update(); };
+  offer.querySelector('.offer__close').addEventListener('click', close);
+  offer.querySelector('.button').addEventListener('click', close);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !offer.hidden) close(); });
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  setTimeout(() => { ready = true; update(); }, 4000);
 }
