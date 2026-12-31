@@ -20,7 +20,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="stylesheet" href="brand.css">
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -37,14 +37,16 @@
     </div>
   </header>
   <main id="main">
-    <section class="wrap page-head">
-      <h1>Get in touch</h1>
-      <div class="direct"><a href="tel:+12182326595">218-232-6595</a><p>Koons Real Estate Inc<br>Florida real estate license CQ1074054</p><p>Call us, or fill this out and we'll get back to you.</p></div>
-    </section>
-    <section class="wrap block block--first">
-      <form id="contactForm" class="js-form" novalidate>
+    <section class="wrap contact">
+      <div class="contact__intro">
+        <h1>Get in touch</h1>
+        <p>Tell us a little about what you need and we'll get back to you.</p>
+        <p>Prefer to call? <a href="tel:+12182326595">218-232-6595</a></p>
+        <p class="contact__license">Koons Real Estate Inc<br>Florida real estate license CQ1074054</p>
+      </div>
+      <form id="contactForm" class="js-form contact__form" novalidate>
         <fieldset>
-          <legend>I'm contacting you because</legend>
+          <legend>Which one are you?</legend>
           <label><input type="radio" name="role" value="owner" checked> I own a rental</label>
           <label><input type="radio" name="role" value="tenant"> I'm a tenant</label>
           <label><input type="radio" name="role" value="renter"> I need a place</label>
