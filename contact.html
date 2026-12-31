@@ -20,7 +20,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="stylesheet" href="brand.css">
-  <link rel="stylesheet" href="style.css?v=10">
+  <link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -44,20 +44,17 @@
         <p>Prefer to call or email?<br><a href="tel:+12182326595">218-232-6595</a><br><a href="mailto:hello@sundaypropertymanagement.com">hello@sundaypropertymanagement.com</a></p>
         <p class="contact__license">Koons Real Estate Inc<br>Florida real estate license CQ1074054</p>
       </div>
-      <form id="contactForm" class="js-form contact__form" novalidate>
-        <fieldset>
+      <form class="js-form contact__form" novalidate>
+        <fieldset class="choice">
           <legend>Which one are you?</legend>
-          <label><input type="radio" name="role" value="owner" checked> I own a rental</label>
-          <label><input type="radio" name="role" value="tenant"> I'm a tenant</label>
-          <label><input type="radio" name="role" value="renter"> I need a place</label>
+          <label><input type="radio" name="role" value="Owner" checked>I own a rental</label>
+          <label><input type="radio" name="role" value="Tenant">I'm a tenant</label>
+          <label><input type="radio" name="role" value="Looking for a place">I need a place</label>
         </fieldset>
         <p class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></p>
         <p class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></p>
-        <p class="field"><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel"></p>
-        <p class="field" data-role="owner"><label for="property">Property address and units</label><input id="property" name="property"></p>
-        <p class="field" data-role="tenant" hidden><label for="home">Your address and unit</label><input id="home" name="home"></p>
-        <p class="field" data-role="renter" hidden><label for="move">When do you want to move?</label><input id="move" name="move_date" type="date"></p>
-        <p class="field field--wide"><label for="message">What's going on?</label><textarea id="message" name="message" rows="5" required></textarea></p>
+        <p class="field field--wide"><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel"></p>
+        <p class="field field--wide"><label for="message">Message</label><textarea id="message" name="message" rows="3" aria-describedby="message-hint" required></textarea><span class="hint" id="message-hint">If it's about a property, include the address.</span></p>
         <div class="send"><button class="button" type="submit">Send</button><p class="js-status" role="status"></p></div>
       </form>
     </section>
@@ -80,6 +77,6 @@
       </div>
     </div>
   </footer>
-  <script src="main.js?v=4"></script>
+  <script src="main.js?v=5"></script>
 </body>
 </html>

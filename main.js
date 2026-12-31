@@ -26,19 +26,6 @@ if (week) {
   select(tabs[tabs.length - 1]);
 }
 
-// Contact form: show the question that fits the person.
-const contact = document.getElementById('contactForm');
-if (contact) {
-  const showRole = () => {
-    contact.querySelectorAll('[data-role]').forEach((field) => {
-      field.hidden = field.dataset.role !== contact.elements.role.value;
-      field.querySelector('input').disabled = field.hidden;
-    });
-  };
-  contact.addEventListener('change', (e) => { if (e.target.name === 'role') showRole(); });
-  showRole();
-}
-
 // Preview only: nothing is sent until a form key is added.
 document.querySelectorAll('.js-form').forEach((form) => {
   form.addEventListener('submit', (e) => {
