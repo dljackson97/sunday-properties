@@ -30,6 +30,8 @@ button { cursor: pointer; }
 .site-footer__contact { font-weight: 500; }
 .site-footer__contact a { display: inline-block; padding-block: 8px; font-size: 24px; font-weight: 500; letter-spacing: -0.02em; }
 
+.site-footer__contact .site-footer__email { padding: 0 0 8px; font-size: 17px; letter-spacing: 0; }
+
 /* Home */
 .hero { padding-block: clamp(32px, 4.5vw, 56px) clamp(36px, 4.5vw, 56px); }
 .hero p { max-width: 54ch; margin: 24px 0; font-size: 19px; }
@@ -108,7 +110,7 @@ summary { font-weight: 600; cursor: pointer; }
 /* Contact */
 .contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); gap: 36px 64px; align-items: start; padding-block: clamp(32px, 5vw, 64px) 80px; }
 .contact h1 { font-size: clamp(40px, 5vw, 60px); }
-.contact__intro p { max-width: 34ch; margin-top: 18px; }
+.contact__intro p { max-width: 38ch; margin-top: 18px; }
 .contact__intro a, .direct a { font-weight: 600; }
 .contact__intro .contact__license { max-width: none; font-size: 15px; }
 .contact__form { padding: clamp(22px, 3vw, 40px); background: var(--sand); }
@@ -121,7 +123,7 @@ fieldset label { position: relative; padding: 12px 8px; border: 1px solid var(--
 fieldset label:has(:focus-visible) { outline: 3px solid var(--charcoal); outline-offset: 3px; }
 fieldset label:has(:checked) { background: var(--charcoal); color: var(--warm-white); }
 fieldset input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
-.field { display: grid; gap: 6px; }
+.field { display: grid; align-content: end; gap: 6px; }
 .field input, .field textarea { width: 100%; padding: 12px 14px; border: 1px solid var(--charcoal); background: var(--warm-white); }
 .send { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
 

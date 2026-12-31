@@ -20,11 +20,11 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="stylesheet" href="brand.css">
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <p class="preview-bar">Preview. The listings and login buttons are placeholders.</p>
+  <p class="preview-bar">Preview. The listings, login buttons and email address aren't active yet.</p>
   <header class="site-header">
     <div class="wrap">
       <a href="index.html" aria-label="Sunday, home"><img src="assets/sunday-logo-color.svg" alt="Sunday" width="124" height="34"></a>
@@ -41,7 +41,7 @@
       <div class="contact__intro">
         <h1>Get in touch</h1>
         <p>Tell us a little about what you need and we'll get back to you.</p>
-        <p>Prefer to call? <a href="tel:+12182326595">218-232-6595</a></p>
+        <p>Prefer to call or email?<br><a href="tel:+12182326595">218-232-6595</a><br><a href="mailto:hello@sundaypropertymanagement.com">hello@sundaypropertymanagement.com</a></p>
         <p class="contact__license">Koons Real Estate Inc<br>Florida real estate license CQ1074054</p>
       </div>
       <form id="contactForm" class="js-form contact__form" novalidate>
@@ -54,7 +54,7 @@
         <p class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></p>
         <p class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></p>
         <p class="field"><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel"></p>
-        <p class="field" data-role="owner"><label for="property">Property address and number of units</label><input id="property" name="property"></p>
+        <p class="field" data-role="owner"><label for="property">Property address and units</label><input id="property" name="property"></p>
         <p class="field" data-role="tenant" hidden><label for="home">Your address and unit</label><input id="home" name="home"></p>
         <p class="field" data-role="renter" hidden><label for="move">When do you want to move?</label><input id="move" name="move_date" type="date"></p>
         <p class="field field--wide"><label for="message">What's going on?</label><textarea id="message" name="message" rows="5" required></textarea></p>
@@ -75,6 +75,7 @@
       </div>
       <div class="site-footer__contact">
         <a href="tel:+12182326595">218-232-6595</a>
+        <p><a class="site-footer__email" href="mailto:hello@sundaypropertymanagement.com">hello@sundaypropertymanagement.com</a></p>
         <p>Koons Real Estate Inc<br>Florida real estate license CQ1074054</p>
       </div>
     </div>
