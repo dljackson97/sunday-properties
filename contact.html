@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Contact | Sunday Properties</title>
+  <meta name="description" content="Talk to Sunday Properties about managing a rental, renting a home or your current lease.">
+  <meta name="theme-color" content="#FAF7F2">
+  <link rel="icon" href="assets/favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="brand.css">
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <p class="preview-bar">Preview. The listings and login buttons are placeholders.</p>
+  <header class="site-header">
+    <div class="wrap">
+      <a href="index.html" aria-label="Sunday, home"><img src="assets/sunday-logo-color.svg" alt="Sunday" width="124" height="34"></a>
+      <nav aria-label="Main">
+        <a href="owners.html">Owners</a>
+        <a href="rentals.html">Rentals</a>
+        <a href="tenants.html">Tenants</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap page-head">
+      <h1>Talk to us.</h1>
+      <div class="direct"><a href="tel:+12182326595">218-232-6595</a><p>Koons Real Estate Inc, doing business as Sunday Properties<br>Florida real estate license CQ1074054</p><p>Call or send the form. Tell us which one you are and we will know where to start.</p></div>
+    </section>
+    <section class="wrap block block--first">
+      <form id="contactForm" novalidate>
+        <fieldset>
+          <legend>Which one are you?</legend>
+          <label><input type="radio" name="role" value="owner" checked> I own a rental</label>
+          <label><input type="radio" name="role" value="tenant"> I rent from you</label>
+          <label><input type="radio" name="role" value="renter"> I need a place</label>
+        </fieldset>
+        <p class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></p>
+        <p class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></p>
+        <p class="field"><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel"></p>
+        <p class="field" data-role="owner"><label for="property">Property address and number of units</label><input id="property" name="property"></p>
+        <p class="field" data-role="tenant" hidden><label for="home">Your address and unit</label><input id="home" name="home"></p>
+        <p class="field" data-role="renter" hidden><label for="move">When do you want to move?</label><input id="move" name="move_date" type="date"></p>
+        <p class="field field--wide"><label for="message">How can we help?</label><textarea id="message" name="message" rows="5" required></textarea></p>
+        <div class="send"><button class="button" type="submit">Send</button><p id="formStatus" role="status"></p></div>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <img src="assets/sunday-logo-on-coral.svg" alt="Sunday" width="150" height="41">
+        <ul>
+          <li><a href="owners.html">Owners</a></li>
+          <li><a href="rentals.html">Rentals</a></li>
+          <li><a href="tenants.html">Tenants</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__contact">
+        <a href="tel:+12182326595">218-232-6595</a>
+        <p>Koons Real Estate Inc, doing business as Sunday Properties<br>Florida real estate license CQ1074054</p>
+      </div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
